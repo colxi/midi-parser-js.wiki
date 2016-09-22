@@ -1,5 +1,5 @@
  <div class="Content">
-        <h1>"MIDI File Format"</h1>
+        <h1>**MIDI File Format**</h1>
         <table border="0" cellspacing="0" cellpadding="0" class="Layout">
             <tbody>
                 <tr>
